@@ -4,17 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Acolyte – Assistant IA vocal</title>
+<link rel="stylesheet" href="https://vitfix.fr/app/fonts/fonts.css">
 <style>
-body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:32px 24px;color:#2A2220;background:#F7F1E8}
-h1{font-size:34px;margin:16px 0 4px}h2{font-size:20px;margin-top:32px;color:#A33F2B}a{color:#A33F2B}
-.sous{color:#A33F2B;font-weight:600;margin:0}.bar{height:6px;border-radius:3px;background:linear-gradient(90deg,#A33F2B 0 80%,#E3A53B 80%)}
-ul{padding-left:22px}footer{margin-top:40px;font-size:14px;color:#6b5f5a}
+:root{--t:#0B7285;--on:#fff;--bg:#F7F7F5;--card:#fff;--tx:#0D0D0D;--mute:#595957;--line:#E8E8E4}
+@media (prefers-color-scheme:dark){:root{--t:#5CC5D8;--on:#0D0D0D;--bg:#141414;--card:#1F1F1E;--tx:#F2F2EE;--mute:#B3B3AD;--line:#3A3A35}}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 system-ui,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--bg)}
+.band{background:#0D0D0D;color:#F2F2EE;padding:16px 16px 32px}
+.band .in,main{max-width:720px;margin:0 auto}
+.logo{display:inline-flex;align-items:center;gap:8px;color:#FFD600;text-decoration:none;font:800 18px "Archivo",system-ui,sans-serif;min-height:48px}
+.logo i{display:block;width:36px;height:36px;border-radius:50%;background:#fff url(vitfix-96.png) center/100% no-repeat}
+h1{font:800 clamp(34px,6.2vw,60px)/1.1 "Archivo",system-ui,sans-serif;margin:24px 0 8px;color:#fff}
+.sous{margin:0;color:#B3B3AD;font-size:17px}
+.band .trait{height:4px;width:64px;border-radius:2px;background:var(--t);margin-top:24px}
+main{padding:24px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--t);border-radius:20px;padding:24px}
+h2{font:800 clamp(22px,3.4vw,28px)/1.25 "Archivo",system-ui,sans-serif;margin:32px 0 8px}
+.card>h2:first-child,.card>p:first-child{margin-top:0}
+a{color:var(--t)}
+ul{padding-left:24px}
+footer{max-width:720px;margin:0 auto;padding:0 16px 48px;font-size:14px;color:var(--mute)}
+footer a{color:inherit}
+@media (min-width:600px){.band{padding:16px 24px 48px}main{padding:32px 24px 48px}footer{padding:0 24px 48px}}
 </style>
+<link rel="icon" type="image/png" href="vitfix-96.png">
 </head>
 <body>
-<div class="bar"></div>
+<header class="band"><div class="in"><a class="logo" href="https://vitfix.fr/"><i aria-hidden="true"></i>Vitfix</a>
 <h1>Acolyte</h1>
 <p class="sous">Assistant IA vocal — dites « salut acolyte »</p>
+<div class="trait"></div></div></header>
+<main><div class="card">
 <p>Votre assistant à temps plein, à la voix. Dites votre phrase d'activation, même téléphone en veille : Acolyte ouvre l'appli Claude et lance aussitôt la conversation vocale. Au bureau, à la maison et surtout en voiture, sans toucher le téléphone.</p>
 
 <h2>Comment ça marche</h2>
@@ -31,6 +51,7 @@ ul{padding-left:22px}footer{margin-top:40px;font-size:14px;color:#6b5f5a}
 <h2>Contact</h2>
 <p><a href="mailto:vitfix.applis@gmail.com">vitfix.applis@gmail.com</a> — <a href="confidentialite.html">Politique de confidentialité</a></p>
 
+</div></main>
 <footer>Acolyte est édité par Vitfix. Appli indépendante, non affiliée à Anthropic. « Claude » est une marque d'Anthropic.</footer>
 </body>
 </html>

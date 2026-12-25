@@ -4,17 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Code antivol – Politique de confidentialité</title>
+<link rel="stylesheet" href="https://vitfix.fr/app/fonts/fonts.css">
 <style>
-body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px;color:#151515;background:#F6F6F4}
-h1{font-size:28px}h2{font-size:19px;margin-top:28px;color:#1240E0}a{color:#1240E0}
-ul{padding-left:22px}.bar{height:6px;border-radius:3px;background:#1240E0}
-@media (prefers-color-scheme:dark){body{color:#ECECEC;background:#111}h2,a{color:#8FA8FF}.bar{background:#8FA8FF}}
+:root{--t:#C62E3A;--on:#fff;--bg:#F7F7F5;--card:#fff;--tx:#0D0D0D;--mute:#595957;--line:#E8E8E4}
+@media (prefers-color-scheme:dark){:root{--t:#FF8F96;--on:#0D0D0D;--bg:#141414;--card:#1F1F1E;--tx:#F2F2EE;--mute:#B3B3AD;--line:#3A3A35}}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 system-ui,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--bg)}
+.band{background:#0D0D0D;color:#F2F2EE;padding:16px 16px 32px}
+.band .in,main{max-width:720px;margin:0 auto}
+.logo{display:inline-flex;align-items:center;gap:8px;color:#FFD600;text-decoration:none;font:800 18px "Archivo",system-ui,sans-serif;min-height:48px}
+.logo i{display:block;width:36px;height:36px;border-radius:50%;background:#fff url(vitfix-96.png) center/100% no-repeat}
+h1{font:800 clamp(34px,6.2vw,60px)/1.1 "Archivo",system-ui,sans-serif;margin:24px 0 8px;color:#fff}
+.sous{margin:0;color:#B3B3AD;font-size:17px}
+.band .trait{height:4px;width:64px;border-radius:2px;background:var(--t);margin-top:24px}
+main{padding:24px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--t);border-radius:20px;padding:24px}
+h2{font:800 clamp(22px,3.4vw,28px)/1.25 "Archivo",system-ui,sans-serif;margin:32px 0 8px}
+.card>h2:first-child,.card>p:first-child{margin-top:0}
+a{color:var(--t)}
+ul{padding-left:24px}
+footer{max-width:720px;margin:0 auto;padding:0 16px 48px;font-size:14px;color:var(--mute)}
+footer a{color:inherit}
+@media (min-width:600px){.band{padding:16px 24px 48px}main{padding:32px 24px 48px}footer{padding:0 24px 48px}}
 </style>
+<link rel="icon" type="image/png" href="vitfix-96.png">
 </head>
 <body>
-<div class="bar"></div>
+<header class="band"><div class="in"><a class="logo" href="https://vitfix.fr/"><i aria-hidden="true"></i>Vitfix</a>
 <h1>Politique de confidentialité de Code antivol</h1>
-<p>Dernière mise à jour : 9 décembre 2026.</p>
+<div class="trait"></div></div></header>
+<main><div class="card"><p>Dernière mise à jour : 9 décembre 2026.</p>
 <p>Code antivol est une appli Android qui demande un second code avant d'éteindre ou de redémarrer le téléphone, pour qu'un voleur ne puisse pas l'éteindre.</p>
 
 <h2>Responsable du traitement</h2>
@@ -43,5 +62,6 @@ ul{padding-left:22px}.bar{height:6px;border-radius:3px;background:#1240E0}
 
 <h2>Modifications</h2>
 <p>En cas de changement, cette page est mise à jour et sa date modifiée.</p>
+</div></main>
 </body>
 </html>
