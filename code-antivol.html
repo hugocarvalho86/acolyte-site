@@ -10,7 +10,8 @@
 @media (prefers-color-scheme:dark){:root{--t:#FF8F96;--on:#0D0D0D;--bg:#141414;--card:#1F1F1E;--tx:#F2F2EE;--mute:#B3B3AD;--line:#3A3A35}}
 *{box-sizing:border-box}
 body{margin:0;font:17px/1.55 system-ui,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--bg)}
-.band{background:#0D0D0D;color:#F2F2EE;padding:16px 16px 32px}
+.band{background:#0D0D0D;color:#F2F2EE;padding:16px 0 32px}
+.band .in{padding:0 16px}
 .band .in,main{max-width:720px;margin:0 auto}
 .logo{display:inline-flex;align-items:center;gap:8px;color:#FFD600;text-decoration:none;font:800 18px "Archivo",system-ui,sans-serif;min-height:48px}
 .logo i{display:block;width:36px;height:36px;border-radius:50%;background:#fff url(vitfix-96.png) center/100% no-repeat}
@@ -25,7 +26,7 @@ a{color:var(--t)}
 ul{padding-left:24px}
 footer{max-width:720px;margin:0 auto;padding:0 16px 48px;font-size:14px;color:var(--mute)}
 footer a{color:inherit}
-@media (min-width:600px){.band{padding:16px 24px 48px}main{padding:32px 24px 48px}footer{padding:0 24px 48px}}
+@media (min-width:600px){.band{padding:16px 0 48px}.band .in{padding:0 24px}main{padding:32px 24px 48px}footer{padding:0 24px 48px}}
 </style>
 <link rel="icon" type="image/png" href="vitfix-96.png">
 </head>
